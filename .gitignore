@@ -1,0 +1,6 @@
+.venv/
+.matplotlib/
+outputs/
+__pycache__/
+*.pyc
+
